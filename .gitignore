@@ -1,0 +1,49 @@
+# Node
+node_modules/
+.env
+npm-debug.log*
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+/dist
+/build
+
+# Vite
+frontend/.vite
+
+# Misc
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/logs/
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/logs/
+
+# Test
+*.test.js
+*.test.ts
+
+# Others
+*.local
+*.cache
+
